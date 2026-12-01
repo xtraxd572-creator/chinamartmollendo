@@ -7561,7 +7561,26 @@ const productosChinaMart = [
   mensaje: 'Hola, quisiera consultar por el pack de estrellas navideñas planas de escarcha multicolores',
   codigo: "",
   stock: null
-}
+},
+    {
+        nombre: "campanas navideñas de glitter",
+        imagen: "campanas.png",
+        categoria: "articulos de navidad",
+        enOferta: true,
+
+        palabrasClave: [
+            "campana",
+            "campanas",
+            "navideños",
+            "glitter",
+            "navidad"
+
+            ],
+        mensaje: "Hola, quisiera consultar por las campanas navideñas de glitter",
+
+        codigo:"",
+        stock: null
+    }
     ];
 
 
